@@ -170,7 +170,10 @@ export default function HomePage() {
       description="Join our happy regulars."
       testimonials={[
         {
-          id: "1",
+>>>>>>> REPLACE
+<<<<<<< SEARCH
+          id: "2",
+=======
           name: "Sarah J.",
           role: "Coffee Enthusiast",
           company: "Alkara Regular",
@@ -186,7 +189,10 @@ export default function HomePage() {
           imageSrc: "https://storage.googleapis.com/webild/default/no-image.jpg?id=at5kyc",
         },
         {
-          id: "3",
+>>>>>>> REPLACE
+<<<<<<< SEARCH
+          id: "4",
+=======
           name: "Elena R.",
           role: "Writer",
           company: "Daily Commuter",
